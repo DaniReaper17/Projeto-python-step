@@ -1,0 +1,30 @@
+
+
+NOME: Daniel Alberto Santos Jaques Alencar
+EMAIL: Danielallbertoalencar@gmail.com
+LINKEDIN: linkedin.com/in/SEU_USERNAME
+GITHUB: github.com/DaniReaper17
+
+RESUMO PROFISSIONAL:
+Desenvolvedor Backend com 3 anos de experiência em Python, Django e FastAPI.
+Experiência com bancos de dados SQL e NoSQL, APIs REST e microsserviços.
+
+HABILIDADES TÉCNICAS:
+- Python (Django, FastAPI, Flask)
+- Bancos de Dados: MySQL, MongoDB, SQLite
+- REST APIs, GraphQL
+- Docker, Git, CI/CD
+- HTML, CSS, JavaScript avançado
+- Testes automatizados (pytest)
+
+FORMAÇÃO:
+- Engenharia de software Ibmec - (2028)
+
+CERTIFICAÇÕES:
+- PCAP — Certified Associate in Python Programming (2024)
+- Cisco NetAcad — Python Essentials 2
+
+IDIOMAS:
+- Português (nativo)
+- Inglês (intermediário — leitura técnica fluente)
+          
